@@ -9,6 +9,9 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "marimo[recommended]>=0.23.4",
+    "matplotlib>=3.10.9",
+    "polars>=1.40.1",
+    "seaborn>=0.13.2",
 ]
 
 [project.scripts]
